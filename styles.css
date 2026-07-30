@@ -1,0 +1,106 @@
+/* ── RESET & VARIABLES ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --verde:          #3a5723;
+  --verde-oscuro:   #24350f;
+  --sage:           #b6c1b0;
+  --dorado:         #b8863b;
+  --dorado-claro:   #e3c789;
+  --crema:          #f7f7f7;
+  --crema-oscuro:   #eceee7;
+  --blanco:         #ffffff;
+  --texto:          #292929;
+  --texto-suave:    #5a5a5a;
+}
+
+body { font-family: 'DM Sans', sans-serif; background: var(--crema); color: var(--texto); line-height: 1.6; }
+.text-center { text-align: center; }
+.section-title { font-family: 'Cormorant Garamond', serif; font-size: 42px; margin-bottom: 30px; color: var(--verde-oscuro); }
+.mt-4 { margin-top: 40px; }
+
+/* ── EFECTOS GLOBALES ── */
+.shadow-effect { box-shadow: 0 10px 25px rgba(0,0,0,0.08); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+button.shadow-effect:hover, a.shadow-effect:hover, .service-card.shadow-effect:hover { transform: translateY(-3px); box-shadow: 0 15px 35px rgba(0,0,0,0.12); }
+
+/* ── NAVEGACIÓN Y LOGO ── */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 5%;
+  background: var(--crema);
+  border-bottom: 1px solid var(--crema-oscuro);
+}
+.brand-logo { width: 100%; max-width: 130px; height: auto; object-fit: contain; }
+
+/* ── HERO SECTION ── */
+.hero-section {
+  background: linear-gradient(135deg, rgba(36,53,15,0.92), rgba(58,87,35,0.85));
+  padding: 100px 5%;
+  display: flex;
+  align-items: center;
+  min-height: 75vh;
+}
+.hero-card { background: var(--crema); padding: 45px; border-radius: 12px; max-width: 600px; border-top: 6px solid var(--verde); }
+.hero-title { font-family: 'Cormorant Garamond', serif; font-size: 46px; line-height: 1.1; margin-bottom: 15px; color: var(--verde-oscuro); }
+.hero-subtitle { font-size: 19px; font-weight: 600; color: var(--verde); margin-bottom: 15px; }
+.hero-text { color: var(--texto-suave); margin-bottom: 30px; font-size: 16px; }
+.btn-verde { display: inline-block; background: var(--verde); color: var(--blanco); padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 700; letter-spacing: 1px; }
+
+/* ── SOBRE EL INSTITUTO ── */
+.about-section { display: flex; align-items: center; gap: 60px; padding: 90px 10%; background: var(--crema); flex-wrap: wrap; }
+.about-image-container { text-align: center; }
+.about-img { width: 260px; height: 260px; object-fit: cover; border-radius: 50%; border: 8px solid var(--dorado); }
+.about-name { margin-top: 20px; font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--verde-oscuro); font-weight: bold; }
+.about-role { color: var(--texto-suave); font-size: 14px; margin-top: 4px; }
+.about-text { flex: 1; min-width: 280px; font-size: 17px; color: var(--texto-suave); }
+.about-text p { margin-bottom: 15px; }
+
+/* ── SERVICIOS ── */
+.services-section { padding: 90px 10%; background: var(--crema-oscuro); }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; }
+.service-card { background: var(--blanco); padding: 35px 25px; border-radius: 12px; text-align: center; border-bottom: 4px solid var(--dorado); }
+.service-icon { font-size: 45px; display: block; margin-bottom: 15px; }
+
+.pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.pricing-card { background: var(--blanco); padding: 35px; border-radius: 12px; text-align: center; border-top: 4px solid var(--dorado); }
+.pricing-card h4 { color: var(--verde-oscuro); font-size: 20px; margin-bottom: 15px; font-weight: 700; }
+.price { font-family: 'Cormorant Garamond', serif; font-size: 42px; font-weight: bold; color: var(--verde-oscuro); margin-bottom: 5px; }
+.price-desc { font-size: 14px; color: var(--texto-suave); }
+
+.cta-inline { text-align: center; margin-top: 50px; }
+.cta-inline p { font-size: 18px; margin-bottom: 18px; color: var(--texto-suave); }
+.btn-outline-verde { background: transparent; border: 2px solid var(--verde); color: var(--verde-oscuro); padding: 12px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; transition: 0.3s; display: inline-block; }
+.btn-outline-verde:hover { background: var(--verde); color: var(--blanco); }
+
+/* ── BENEFICIOS ── */
+.benefits-section { padding: 90px 10%; background: var(--verde-oscuro); }
+.benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; max-width: 1000px; margin: 0 auto; }
+.benefit-card { background: rgba(247,247,247,0.06); border: 1px solid rgba(227,199,137,0.25); border-radius: 12px; padding: 35px 25px; text-align: center; }
+.benefit-card h4 { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--dorado-claro); margin-bottom: 12px; }
+.benefit-card p { color: #d8ddd3; font-size: 15px; }
+
+/* ── CONTACTO DIRECTO ── */
+.contact-section { padding: 90px 10%; background: var(--crema); text-align: center; }
+.contact-sub { color: var(--texto-suave); font-size: 17px; margin-top: -15px; margin-bottom: 10px; }
+.contact-buttons { display: flex; justify-content: center; gap: 25px; margin-top: 40px; flex-wrap: wrap; }
+.btn-verde-large { background: var(--verde); color: var(--blanco); padding: 16px 45px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 18px; transition: 0.3s; text-align: center; }
+.contact-phone { margin-top: 25px; font-size: 17px; color: var(--texto-suave); }
+
+/* ── FOOTER ── */
+.footer-section { background: var(--verde-oscuro); color: var(--blanco); padding: 60px 10%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 30px; border-top: 4px solid var(--dorado); }
+.footer-info h4 { font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--dorado-claro); margin-bottom: 5px; }
+.footer-info p { font-size: 15px; color: #ccc; margin: 4px 0; }
+.footer-contact p { margin: 8px 0; font-size: 15px; color: #ccc; }
+
+/* ── WHATSAPP FLOTANTE ── */
+.whatsapp-float { position: fixed; bottom: 30px; right: 30px; background-color: #25d366; color: #FFF; border-radius: 50px; width: 65px; height: 65px; display: flex; align-items: center; justify-content: center; z-index: 1000; }
+
+/* ── RESPONSIVE (CELULARES) ── */
+@media (max-width: 768px) {
+  .about-section { flex-direction: column; text-align: center; padding: 60px 5%; }
+  .about-img { width: 200px; height: 200px; }
+  .footer-section { flex-direction: column; text-align: center; }
+  .hero-title { font-size: 34px; }
+}
